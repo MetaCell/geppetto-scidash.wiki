@@ -1,3 +1,5 @@
+> Important note: everything which is not covered here should be covered with rules from this page - https://github.com/MetaCell/lunapark-dev/wiki/Linting
+
 # JS
 
 ## Components
