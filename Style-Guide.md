@@ -29,9 +29,9 @@
 
 # CSS
 
-**ID** - small letters and - as a separator
+**ID** - small letters and `-` as a separator
 
-**Class** - small letters and - as a separator
+**Class** - small letters and `-` as a separator
 
 > It's preferred to use classes instead of ID in case you do some styling, if you need to get DOM element from JS, you may mark it with ID.
 
