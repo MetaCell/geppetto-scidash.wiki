@@ -2,7 +2,7 @@
 
 ## Components
 
-**View name** - Camel case with first capital letter (ExampleForAViewName). 
+**View name** - PascalCase (ExampleForAViewName). 
 
 **Container name** - Same as for the view, but with `Container` at the end of the name.
 
@@ -12,20 +12,19 @@
 
 ## Actions
 
-**Creators and actions** - filename: small letters and `-` as separator, function names: in camelCase
+**Creators and actions** - filename: small letters and `-` as separator
 
 ## Services
 
-**Class name** - should represent what service do, and be CamelCased with first capital letter
+**Class name** - should represent what service do
 
 ## Shared
 
-**Class name** - should represent what service do, and be CamelCased with first capital letter
+**Class name** - should represent what class do
 
 ## Reducers
 
-**Reducers** - filename: small letters and `-` as separator, and `scidash-` as a prefix, function names: in camelCase
-
+**Reducers** - filename: small letters and `-` as separator, and `scidash-` as a prefix
 
 # CSS
 
